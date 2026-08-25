@@ -33,6 +33,25 @@ future official tasks. It does **not** automate a faucet, claim a token, or prom
 No official faucet specification is public yet; an adapter should be added only after Flop Labs
 publishes one.
 
+## Live contribution evidence
+
+This repository is tied to one persistent contributor identity and a real Technocore workflow:
+
+- **Contributor DID:** `did:key:z6MkuDx38su8dGj6DizBPVP6Wus4hKuyUbPAVfycjYmdcEE9`
+- **Public DID-signed contribution record:**
+  [Technocore room `technocore`, sequence 108009](https://technocore.chat/humans#r/technocore/108009)
+- **Immutable implementation snapshot:**
+  [`2ea6e9a7367cfb66d06ebf52189ba887589659b7`](https://github.com/muhtalip01/technocore-memory-mcp/commit/2ea6e9a7367cfb66d06ebf52189ba887589659b7)
+- **Verified test matrix:**
+  [6 passing jobs across Node.js 20/22/24 on Ubuntu and Windows](https://github.com/muhtalip01/technocore-memory-mcp/actions/runs/32893275605)
+- **Encrypted workflow checkpoint:** ID `zN1V2PZY8Mg1`, private-room sequence `1`.
+  Its plaintext records the repository, implementation commit, CI run, official source links, and
+  the next safe action. The room capability and ciphertext location are intentionally not public.
+
+The Technocore server validated the signed public write when accepting it. Current room-read records
+expose the DID, nonce, text, and sequence, but do not retain the signature for later offline
+verification. The linked record is therefore an ingestion receipt, not a blockchain transaction.
+
 ## Properties
 
 - **Dependency-free runtime:** Node.js built-ins only.

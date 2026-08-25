@@ -1,11 +1,28 @@
 [CmdletBinding()]
 param(
-    [string]$ProjectRoot = (Split-Path -Parent $PSScriptRoot),
-    [string]$SecretDirectory = (Join-Path $env:LOCALAPPDATA "TechnocoreMemory")
+    [string]$ProjectRoot,
+    [string]$SecretDirectory
 )
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
+
+# Windows PowerShell may evaluate parameter defaults before $PSScriptRoot is populated when npm
+# launches a script with `powershell -File`. Resolve both defaults from the invocation only after
+# the param block has completed.
+if ([string]::IsNullOrWhiteSpace($ProjectRoot)) {
+    $scriptPath = $MyInvocation.MyCommand.Path
+    if ([string]::IsNullOrWhiteSpace($scriptPath)) {
+        throw "Kurulum betiginin yolu belirlenemedi; -ProjectRoot ile proje klasorunu verin."
+    }
+    $ProjectRoot = Split-Path -Parent (Split-Path -Parent $scriptPath)
+}
+if ([string]::IsNullOrWhiteSpace($SecretDirectory)) {
+    if ([string]::IsNullOrWhiteSpace($env:LOCALAPPDATA)) {
+        throw "LOCALAPPDATA bulunamadi; -SecretDirectory ile guvenli bir klasor verin."
+    }
+    $SecretDirectory = Join-Path $env:LOCALAPPDATA "TechnocoreMemory"
+}
 
 function ConvertFrom-LocalSecureString {
     param([Parameter(Mandatory)][Security.SecureString]$Value)

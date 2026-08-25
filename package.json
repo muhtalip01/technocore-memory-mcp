@@ -14,10 +14,12 @@
   "scripts": {
     "test": "node --test",
     "check": "node --check src/protocol.mjs && node --check src/vault.mjs && node --check src/checkpoint.mjs && node --check src/client.mjs && node --check src/service.mjs && node --check src/mcp-protocol.mjs && node --check src/mcp.mjs && node --check src/cli.mjs",
-    "self-test": "node src/cli.mjs self-test"
+    "self-test": "node src/cli.mjs self-test",
+    "setup:windows": "powershell -NoProfile -File scripts/setup-windows.ps1"
   },
   "files": [
     "src/",
+    "scripts/",
     "docs/",
     "vectors/",
     "examples/mcp-config.json",

@@ -12,6 +12,19 @@ durmaktır.
 
 ## Güvenli kurulum
 
+Windows'ta önerilen en kolay yol, proje klasöründe aşağıdaki komutu kendi PowerShell terminalinizde
+çalıştırmaktır:
+
+```powershell
+npm run setup:windows
+```
+
+Betik parolayı görünmeden iki kez sorar, yalnızca mevcut Windows hesabının okuyabileceği iki dosya
+oluşturur ve herkese açık DID'nizi ekrana yazar. Technocore'a ilk sahiplik kaydını göndermeden önce
+ayrıca `e/H` onayı ister. Parolayı bu sohbete yazmayın.
+
+Elle kurulum yapmak isterseniz:
+
 1. En az 12 baytlık güçlü bir parolayı parola yöneticinizde üretin.
 2. Parolayı sohbet mesajına, komut satırına, GitHub'a veya `.env` dosyasına yazmayın. Yalnızca repo
    dışındaki yerel bir parola dosyasına kaydedin.

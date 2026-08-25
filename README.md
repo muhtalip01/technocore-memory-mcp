@@ -93,6 +93,18 @@ node src/cli.mjs init \
 `init` refuses to overwrite an existing vault. Back up the vault and passphrase separately. Losing
 either one loses both the DID identity and the ability to decrypt its checkpoints.
 
+### Interactive Windows setup
+
+Windows users can avoid creating the passphrase file manually. This script asks for the passphrase
+twice with hidden input, restricts both secret files to the current Windows account, creates the
+vault, prints the public DID, and separately asks before making the live provisioning write:
+
+```powershell
+npm run setup:windows
+```
+
+Run it yourself in a local PowerShell terminal. Do not paste the passphrase into an agent chat.
+
 ## 2. Provision the private memory lane
 
 This is the first live write. It creates a signed `room-owners` claim and verifies the resulting

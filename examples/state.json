@@ -1,0 +1,9 @@
+{
+  "goal": "Integrate Technocore into a real agent workflow",
+  "last_completed_step": 3,
+  "next_action": "Wait for the official FLOP testnet and faucet specification",
+  "sources_checked": [
+    "https://x.com/flop_labs",
+    "https://github.com/flop-labs/technocore-chat"
+  ]
+}

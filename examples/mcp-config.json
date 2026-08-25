@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "technocore-memory": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/technocore-memory-mcp/src/mcp.mjs"
+      ],
+      "env": {
+        "TECHNOCORE_MEMORY_VAULT": "/absolute/private/path/technocore-memory.vault.json",
+        "TECHNOCORE_MEMORY_PASSPHRASE_FILE": "/absolute/private/path/passphrase.txt"
+      }
+    }
+  }
+}

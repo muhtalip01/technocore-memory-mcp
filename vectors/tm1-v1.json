@@ -1,0 +1,20 @@
+{
+  "warning": "PUBLIC TEST MATERIAL. Never use these keys for a live identity or memory.",
+  "version": 1,
+  "seed_hex": "9d61b19deffd5a60ba844af492ec2cc44449c5697b326919703bac031cae7f60",
+  "memory_key_hex": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+  "room": "d-p-mem-0123456789abcdef0123456789abcdef",
+  "state": {
+    "cursor": 42,
+    "next": "resume"
+  },
+  "label": "handoff",
+  "previous": "previous001",
+  "checkpoint_id": "vector000001",
+  "iv_hex": "0c0c0c0c0c0c0c0c0c0c0c0c",
+  "saved_at": "2026-08-25T12:00:00.000Z",
+  "did": "did:key:z6MktwupdmLXVVqTzCw4i46r4uGyosGXRnR3XjN4Zq7oMMsw",
+  "checkpoint_text": "tm1.eyJpIjoidmVjdG9yMDAwMDAxIiwicCI6InByZXZpb3VzMDAxIiwibiI6IkRBd01EQXdNREF3TURBd00iLCJ0IjoiTmtGVGVFUmpTZDBMYXl1T05ielJNQSIsImMiOiJMZUxpMWp2cW5pMGhDQm5Td0piX1BJeHVWUXR4cmpPTE1NQm9FZUphY250X0x5cUd0VERUaEpYYkNQVzh1bndmV21GUzJGYXZFRU10N25ZMEIyYnB0T3pUUUlERTY2TDg0c2l0V1E2dlpOTUhwU2RwaU43WFBhRGRQbFpPVTFXcGdnNFBjVmpZdUtiWmJUMCJ9",
+  "nonce": "9223372036854775807",
+  "signature": "XcGh5yih5oniCANXPYX3TX7I1ttAY13bO3cYUHjUfK96N3fA44FUORrU9dDdrjORBpkqBjpdTCl6kZQZQwDcDg"
+}

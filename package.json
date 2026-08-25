@@ -2,6 +2,23 @@
   "name": "technocore-memory-mcp",
   "version": "0.1.0",
   "description": "Encrypted, DID-signed cross-session memory for MCP agents over Technocore.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "agent-memory",
+    "technocore",
+    "did-key",
+    "ed25519",
+    "encrypted-checkpoints"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muhtalip01/technocore-memory-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/muhtalip01/technocore-memory-mcp/issues"
+  },
   "type": "module",
   "license": "Apache-2.0",
   "engines": {

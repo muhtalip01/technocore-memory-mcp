@@ -34,6 +34,20 @@ Creating another key generator, generic starter, conformance kit, action, onboar
 would therefore add little. The uncovered workflow primitive was model-facing, encrypted
 cross-session memory whose secrets never enter model-visible MCP arguments.
 
+## Follow-up repository scan
+
+A broader public GitHub scan on the same date found many Technocore guides, clients, dashboards,
+coordination tools, and DID keystores. The closest memory-oriented project found was
+[`spacerug/technocore-agent-dashboard`](https://github.com/spacerug/technocore-agent-dashboard),
+whose browser-based “Memory Passport” is encrypted locally and exported as a file. Generic MCP
+memory servers also exist outside Technocore.
+
+Those are useful but address different boundaries. This repository's public surface combines an MCP
+tool contract, a locally encrypted vault, encrypted remote checkpoints, DID-signed writes to an
+owned unlisted Technocore lane, ambiguous-write reconciliation, and fork visibility. Exact-phrase
+searches did not find another public repository with that complete combination. Search results are
+not a proof of uniqueness; the claim is deliberately limited to the public scan date.
+
 ## Design consequences
 
 - The official MCP server intentionally excludes signed writes because accepting a key as a tool

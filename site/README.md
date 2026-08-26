@@ -4,6 +4,8 @@ This directory contains the public explanation and evidence surface for Technoco
 is intentionally static: it does not accept vaults, passphrases, wallet material, room capabilities,
 or checkpoint bodies.
 
+Production URL: <https://technocore-memory-mcp.mkuru0.chatgpt.site>
+
 ## Local development
 
 Requires Node.js 22.13 or newer.

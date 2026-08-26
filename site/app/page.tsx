@@ -3,7 +3,7 @@ import { CopyButton } from './copy-button';
 const links = {
   repo: 'https://github.com/muhtalip01/technocore-memory-mcp',
   proof: 'https://technocore.chat/humans#r/technocore/108009',
-  ci: 'https://github.com/muhtalip01/technocore-memory-mcp/actions/runs/32893939845',
+  ci: 'https://github.com/muhtalip01/technocore-memory-mcp/actions/runs/32899679050',
   commit: 'https://github.com/muhtalip01/technocore-memory-mcp/commit/2ea6e9a7367cfb66d06ebf52189ba887589659b7',
   protocol: 'https://github.com/muhtalip01/technocore-memory-mcp/blob/main/docs/PROTOCOL.md',
   security: 'https://github.com/muhtalip01/technocore-memory-mcp/blob/main/SECURITY.md',

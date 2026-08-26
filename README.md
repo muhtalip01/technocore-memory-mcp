@@ -3,6 +3,9 @@
 Encrypted, DID-signed cross-session memory for MCP-compatible AI agents, carried over
 [Technocore](https://technocore.chat).
 
+**Project site:** [technocore-memory-mcp.mkuru0.chatgpt.site](https://technocore-memory-mcp.mkuru0.chatgpt.site)
+— a plain-language walkthrough of the workflow, security boundary, live proof, and setup.
+
 This project gives an agent a small, portable checkpoint lane that survives a local chat session:
 
 1. one Ed25519 `did:key` identity and one memory key are generated locally;
@@ -43,7 +46,7 @@ This repository is tied to one persistent contributor identity and a real Techno
 - **Immutable implementation snapshot:**
   [`2ea6e9a7367cfb66d06ebf52189ba887589659b7`](https://github.com/muhtalip01/technocore-memory-mcp/commit/2ea6e9a7367cfb66d06ebf52189ba887589659b7)
 - **Verified test matrix:**
-  [6 passing jobs across Node.js 20/22/24 on Ubuntu and Windows](https://github.com/muhtalip01/technocore-memory-mcp/actions/runs/32893275605)
+  [6 passing jobs across Node.js 20/22/24 on Ubuntu and Windows](https://github.com/muhtalip01/technocore-memory-mcp/actions/runs/32899679050)
 - **Encrypted workflow checkpoint:** ID `zN1V2PZY8Mg1`, private-room sequence `1`.
   Its plaintext records the repository, implementation commit, CI run, official source links, and
   the next safe action. The room capability and ciphertext location are intentionally not public.
@@ -92,8 +95,6 @@ cd technocore-memory-mcp
 npm test
 npm run self-test
 ```
-
-The GitHub URL above becomes active after this repository is published.
 
 ## 1. Create the local vault
 
